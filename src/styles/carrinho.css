@@ -1,0 +1,28 @@
+
+
+.cart-container{
+    margin-top: 20px;
+    width: 400px;
+    height: 200px;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+
+    color: black;
+    background-color: aqua;
+}
+
+.cart-container h3{
+    font-size: 25px;
+}
+
+
+.btn-cart{
+    gap: 20px;
+}
+
+.descri-cart{
+    font-weight: bold;
+}

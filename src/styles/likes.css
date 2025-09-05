@@ -1,0 +1,15 @@
+
+
+.like-container{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+    margin-bottom: 20px;
+    height: 200px;
+    width: 400px;
+    gap: 15px;
+    
+    background-color: rgb(31, 87, 35);
+}
+
